@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sat Jul 18 16:45:47 2026
+# Process ID: 28404
+# Current directory: D:/BF-V-Xilinx/vivado_proj/BF_V_Xilinx.runs/impl_1
+# Command line: vivado.exe -log bf_fpga_host_top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source bf_fpga_host_top.tcl -notrace
+# Log file: D:/BF-V-Xilinx/vivado_proj/BF_V_Xilinx.runs/impl_1/bf_fpga_host_top.vdi
+# Journal file: D:/BF-V-Xilinx/vivado_proj/BF_V_Xilinx.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source bf_fpga_host_top.tcl -notrace

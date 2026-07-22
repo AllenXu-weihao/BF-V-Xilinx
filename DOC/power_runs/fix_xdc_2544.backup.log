@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sat Jul 18 16:55:01 2026
+# Process ID: 2544
+# Current directory: C:/Users/15209/Desktop/BF-v
+# Command line: vivado.exe -mode batch -source D:/BF-V-Xilinx/fix_xdc_in_project.tcl -log D:/BF-V-Xilinx/DOC/power_runs/fix_xdc.log -journal D:/BF-V-Xilinx/DOC/power_runs/fix_xdc.jou
+# Log file: D:/BF-V-Xilinx/DOC/power_runs/fix_xdc.log
+# Journal file: D:/BF-V-Xilinx/DOC/power_runs/fix_xdc.jou
+#-----------------------------------------------------------
+source D:/BF-V-Xilinx/fix_xdc_in_project.tcl
+couldn't read file "D:/BF-V-Xilinx/fix_xdc_in_project.tcl": no such file or directory
+INFO: [Common 17-206] Exiting Vivado at Sat Jul 18 16:55:02 2026...

@@ -1,0 +1,27 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sat Jul 18 16:56:27 2026
+# Process ID: 31200
+# Current directory: C:/Users/15209/Desktop/BF-v
+# Command line: vivado.exe -mode batch -source D:/BF-V-Xilinx/fix_xdc_save.tcl -log D:/BF-V-Xilinx/DOC/power_runs/fix_xdc2.log -journal D:/BF-V-Xilinx/DOC/power_runs/fix_xdc2.jou
+# Log file: D:/BF-V-Xilinx/DOC/power_runs/fix_xdc2.log
+# Journal file: D:/BF-V-Xilinx/DOC/power_runs/fix_xdc2.jou
+#-----------------------------------------------------------
+source D:/BF-V-Xilinx/fix_xdc_save.tcl
+# set root     [file normalize [file dirname [info script]]]
+# set proj_xpr [file join $root vivado_proj BF_V_Xilinx.xpr]
+# open_project $proj_xpr
+Scanning sources...
+Finished scanning sources
+# set xdc_in_proj [get_files -quiet -of_objects [get_filesets constrs_1] *.xdc]
+# puts "XDC count: [llength $xdc_in_proj]"
+XDC count: 1
+# foreach f $xdc_in_proj { puts "  $f" }
+  D:/BF-V-Xilinx/vivado_proj/BF_V_Xilinx.srcs/constrs_1/imports/constr/bf_fpga_host.xdc
+# set_property target_constrs_file [lindex $xdc_in_proj 0] [current_fileset -constrset]
+# close_project
+# puts DONE
+DONE
+INFO: [Common 17-206] Exiting Vivado at Sat Jul 18 16:56:29 2026...

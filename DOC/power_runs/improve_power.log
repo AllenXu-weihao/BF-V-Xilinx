@@ -1,0 +1,108 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sat Jul 18 16:44:40 2026
+# Process ID: 21740
+# Current directory: C:/Users/15209/Desktop/BF-v
+# Command line: vivado.exe -mode batch -source D:\BF-V-Xilinx\improve_power.tcl -log D:\BF-V-Xilinx\DOC\power_runs\improve_power.log -journal D:\BF-V-Xilinx\DOC\power_runs\improve_power.jou
+# Log file: D:/BF-V-Xilinx/DOC/power_runs/improve_power.log
+# Journal file: D:\BF-V-Xilinx\DOC\power_runs\improve_power.jou
+#-----------------------------------------------------------
+source {D:\BF-V-Xilinx\improve_power.tcl}
+# set root      [file normalize [file dirname [info script]]]
+# set proj_xpr  [file join $root vivado_proj BF_V_Xilinx.xpr]
+# set xdc_file  [file join $root constr bf_fpga_host.xdc]
+# set out_dir   [file join $root DOC power_runs]
+# file mkdir $out_dir
+# if {![file exists $proj_xpr]} {
+#     error "Project not found: $proj_xpr"
+# }
+# if {![file exists $xdc_file]} {
+#     error "XDC not found: $xdc_file"
+# }
+# open_project $proj_xpr
+Scanning sources...
+Finished scanning sources
+# set already [get_files -quiet -of_objects [get_filesets constrs_1] *.xdc]
+# if {[llength $already] == 0} {
+#     puts "INFO: Adding XDC to constrs_1: $xdc_file"
+#     add_files -fileset constrs_1 -norecurse $xdc_file
+#     set_property used_in_synthesis true  [get_files $xdc_file]
+#     set_property used_in_implementation true [get_files $xdc_file]
+# } else {
+#     puts "INFO: constrs_1 already has: $already"
+# }
+INFO: Adding XDC to constrs_1: D:/BF-V-Xilinx/constr/bf_fpga_host.xdc
+# update_compile_order -fileset sources_1
+# open_run impl_1
+INFO: [Netlist 29-17] Analyzing 158 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.3
+INFO: [Device 21-403] Loading part xc7a100tfgg484-2L
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.224 . Memory (MB): peak = 651.293 ; gain = 5.496
+Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.224 . Memory (MB): peak = 651.293 ; gain = 5.496
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 651.312 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+open_run: Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 651.312 ; gain = 327.664
+# if {[llength [get_clocks -quiet]] == 0} {
+#     puts "INFO: No clocks in design; creating clk 100 MHz on port clk"
+#     create_clock -period 10.000 -name clk -waveform {0.000 5.000} [get_ports clk]
+# } else {
+#     puts "INFO: Clocks present: [get_clocks]"
+# }
+INFO: No clocks in design; creating clk 100 MHz on port clk
+# report_power -file [file join $out_dir power_A_with_clock.rpt]
+Command: report_power -file D:/BF-V-Xilinx/DOC/power_runs/power_A_with_clock.rpt
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+# report_timing_summary -file [file join $out_dir timing_A_with_clock.rpt]
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2L, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+# puts "INFO: Method B â€? set_switching_activity (moderate)"
+INFO: Method B â€? set_switching_activity (moderate)
+# set_switching_activity -default_toggle_rate 12.5
+# set_switching_activity -default_static_probability 0.5
+# set host_ports [get_ports -quiet {we re addr[*] wdata[*] rdata[*] rst_n}]
+# if {[llength $host_ports] > 0} {
+#     set_switching_activity -toggle_rate 1.0 -static_probability 0.5 $host_ports
+# }
+# report_power -file [file join $out_dir power_B_manual_activity.rpt]
+Command: report_power -file D:/BF-V-Xilinx/DOC/power_runs/power_B_manual_activity.rpt
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+# puts "INFO: Method B2 â€? lower toggle_rate 5%"
+INFO: Method B2 â€? lower toggle_rate 5%
+# set_switching_activity -default_toggle_rate 5.0
+# set_switching_activity -default_static_probability 0.5
+# if {[llength $host_ports] > 0} {
+#     set_switching_activity -toggle_rate 0.5 -static_probability 0.5 $host_ports
+# }
+# report_power -file [file join $out_dir power_B2_toggle5.rpt]
+Command: report_power -file D:/BF-V-Xilinx/DOC/power_runs/power_B2_toggle5.rpt
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+# puts "INFO: Done. Reports in $out_dir"
+INFO: Done. Reports in D:/BF-V-Xilinx/DOC/power_runs
+# puts "INFO: Next (optional full A): reset_run impl_1; launch_runs impl_1 -jobs 8; wait_on_run impl_1"
+INFO: Next (optional full A): reset_run impl_1; launch_runs impl_1 -jobs 8; wait_on_run impl_1
+# puts "INFO: Then re-run this script or report_power again after re-impl with XDC."
+INFO: Then re-run this script or report_power again after re-impl with XDC.
+# close_project
+INFO: [Common 17-206] Exiting Vivado at Sat Jul 18 16:44:59 2026...
